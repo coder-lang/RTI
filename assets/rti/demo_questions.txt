@@ -1,0 +1,50 @@
+FIVE DEMO RTI QUESTIONS (paste each block into 'Draft RTI reply' > Paste text)
+Each reproduces TRAI's actual reply word for word, row by row. Source: assets/rti/replies/<id>.pdf
+
+=== 1. RTI-11 ===
+Request email id of TRAI for making complaint against ACT
+FIBRENET for indulging in unethical trade practices
+
+=== 2. RTI-16 ===
+Under the Right to Information Act, please provide:
+1. A list of all back references from the Department of
+Telecommunications currently pending with TRAI
+2. A copy of all such back references
+
+=== 3. RTI-21 ===
+Please provide me with the following information:
+1- How many days after the recharge expires can network providers
+disable incoming service?
+2- How many days after the recharge expires can network providers
+deactivate the SIM?
+3- If the network provider deactivates the SIM, how and within how
+many days can it be reactivated?
+4- Where can I complain if the company deactivates the SIM within
+the stipulated time limit?
+
+=== 4. RTI-22 ===
+1. What is maximum time limit to disconnect/ceased permanently any
+mobile number by telecom operator.
+2. What is penalty to not comply maximum time limit as per TRAI to
+disconnect/ceased any mobile connection permanently.
+
+=== 5. RTI-13 ===
+Respected Sir/Madam,
+I am a consumer of Jio Fiber (Reliance Jio Infocomm Limited) from
+Chhattisgarh Circle. Despite repeated attempts, my complaint is not
+being registered and no SR/Docket Number is being issued. I only
+receive automated replies without formal complaint registration, which
+is against the Telecom Consumers Complaint Redressal Regulations,
+2012 (TCCR Regulations) of TRAI.
+Under the RTI Act, 2005, kindly provide the following information:
+1. What monitoring mechanism does TRAI have to ensure that telecom
+service providers (like Jio Fiber) register consumer complaints and
+issue docket numbers as per TCCR Regulations, 2012? Please provide
+related circulars/guidelines.
+2. Whether TRAI has received any complaints from consumers in
+Chhattisgarh Circle against Jio Fiber regarding non-registration of
+complaints during the last 2 years? If yes, kindly provide the number
+of such complaints and action taken.
+3. What action or penalty can TRAI take if a telecom service provider
+fails to comply with TCCR Regulations, 2012 in registering
+complaints and providing docket numbers?

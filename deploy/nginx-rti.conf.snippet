@@ -1,0 +1,15 @@
+# Optional: paste inside the existing `server { ... }` block for haritsameekshaai.in, then `sudo nginx -t && sudo systemctl reload nginx`.
+# The UI uses relative URLs, so it works under any prefix.
+    location = /rti-guideline { return 301 /rti-guideline/; }
+    location /rti-guideline/ {
+        proxy_pass http://127.0.0.1:8504/;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_buffering off;
+        client_max_body_size 100M;
+        proxy_read_timeout 300s;
+        proxy_send_timeout 300s;
+    }

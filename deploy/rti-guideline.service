@@ -1,0 +1,16 @@
+[Unit]
+Description=RTI Guideline Compliance Checker (FastAPI + React UI) on port 8504
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/azureuser/RTI_Guideline_Checker/backend
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/home/azureuser/RTI_Guideline_Checker/venv/bin/uvicorn app.main:app_factory --factory --host 0.0.0.0 --port 8504 --proxy-headers --forwarded-allow-ips=*
+Restart=always
+RestartSec=3
+StandardOutput=append:/home/azureuser/RTI_Guideline_Checker/logs/server.log
+StandardError=append:/home/azureuser/RTI_Guideline_Checker/logs/server.log
+
+[Install]
+WantedBy=default.target

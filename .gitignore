@@ -1,0 +1,55 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+id_rsa
+*credentials*.json
+*secrets*.json
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# Frontend
+node_modules/
+frontend/dist/
+dist/
+
+# Logs and temporary files
+*.log
+*.tmp
+.cache/
+.DS_Store
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Project data and archives
+RTI.zip
+Agra_DPR_December_2017.pdf
+RTI-Query and Response.xlsx
+data/
+tests_data/
+vendor/
+
+# Project data and archives
+RTI.zip
+Agra_DPR_December_2017.pdf
+RTI-Query and Response.xlsx
+data/
+tests_data/
+vendor/
+
+# RTI documents pending privacy review
+assets/rti/replies/
+assets/rti/samples/
+assets/rti/urls_and_responses.xlsx
